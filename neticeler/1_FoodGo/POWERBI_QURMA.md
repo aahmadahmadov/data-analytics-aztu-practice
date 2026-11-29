@@ -49,7 +49,7 @@ Repo = bu layihənin bütün kod və izah faylları (Power Query `.m` faylları,
 `DataQovluq.m`, `Rayon_xeritesi.m`, `Odenis_xeritesi.m`, `Legv_xeritesi.m`, `Metbex_xeritesi.m`, `Neqliyyat_xeritesi.m`, `Sifarisler.m`, `Restoranlar.m`, `Kuryerler.m`, `Hava.m`.
 
 ### 0.3. Xam datanı ayrıca götür (GitHub-da YOXDUR)
-Xam data (Excel və CSV faylları) böyükdür, ona görə GitHub-a yüklənməyib. Onu layihə sahibindən ayrıca almalısan: `1_FoodGo_Yemek_Catdirilmasi.zip` faylı (USB, e-poçt, Google Drive və s.).
+Xam data repo-nun kökündədir: **`1_FoodGo_Yemek_Catdirilmasi.zip`** faylı (indicə açdığın `data-analytics-aztu-practice-main` qovluğunun içində). Ayrıca heç kimdən almağa ehtiyac yoxdur.
 
 ☐ `C:\` diskində `data` adlı qovluq yarat: **File Explorer → This PC → Local Disk (C:)** → boş yerə sağ klik → **New → Folder** → ad: `data`.
 ☐ `1_FoodGo_Yemek_Catdirilmasi.zip` faylına sağ klik → **Extract All…**.

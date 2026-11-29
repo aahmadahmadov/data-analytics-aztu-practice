@@ -27,7 +27,7 @@ Tapşırıqlar **Power BI** üçündür (Power Query → Model → DAX → Dashb
    - Power Query M kodu və DAX ölçüləri **mətn kimi** hazırlanır. M/DAX burada işə salınmır — bunu `.md`-də açıq yaz.
    - Python məntiqi M məntiqi ilə **eyni addımları** izləməlidir ki, rəqəmlər üst-üstə düşsün.
    - `.pbix`-i **Windows-u olan başqa biri** (və ya istifadəçi universitet laboratoriyasında) GitHub-dan repo-nu götürüb `POWERBI_QURMA.md` təlimatı ilə yığır. Bu təlimat Power BI-ı ilk dəfə açan adamın belə sual vermədən izləyə biləcəyi qədər dəqiq olmalıdır.
-6. **Git**: hər mərhələ bitəndə commit et və `origin main`-ə push et (`https://github.com/aahmadahmadov/data-analytics-aztu-practice`). Xam data və zip-lər git-ə düşmür.
+6. **Git**: hər mərhələ bitəndə commit et və `origin main`-ə push et (`https://github.com/aahmadahmadov/data-analytics-aztu-practice`). Xam data git-ə yalnız `.zip` kimi düşür (açılmış qovluqlar yox). `temiz_data/` həm açıq, həm də `neticeler/<qısa ad>/<qısa ad>_temiz_data.zip` kimi git-dədir; təmizləmə skripti yenidən işləsə, zip-i də yenilə. İstisna: `4_Elektronika/temiz_data/Satislar.csv` (115 MB > GitHub-un 100 MB limiti) yalnız zip-in içindədir.
 7. Dil: bütün `.md`, şərhlər və Power Query addım adları **Azərbaycan dilində**.
 
 ## Python
@@ -77,5 +77,6 @@ neticeler/<qısa ad>/
 ├── scripts/                01_kesfiyyat.py, 02_temizleme.py, 04_analiz.py
 ├── power_query/            hər sorğu üçün bir .m faylı
 ├── qrafikler/              .png qrafiklər
-└── temiz_data/             təmizlənmiş .csv (git-ə düşmür)
+├── temiz_data/             təmizlənmiş .csv
+└── <qısa ad>_temiz_data.zip  temiz_data-nın zip nüsxəsi (paylaşmaq üçün)
 ```

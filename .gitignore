@@ -1,11 +1,10 @@
-# Xam data böyükdür və .zip ehtiyat nüsxələri var — git-ə əlavə olunmur
+# Açılmış xam data qovluqları git-ə düşmür — xam data repo-da .zip kimi saxlanır
 1_FoodGo_Yemek_Catdirilmasi/
 3_TexnoModa_Onlayn_Magaza/
 4. Elektornika şəbəkəsi/
-*.zip
 
-# Təmizlənmiş data skriptlə yenidən yaradıla bilir
-neticeler/*/temiz_data/
+# GitHub 100 MB-dan böyük faylı qəbul etmir (115 MB) — bu fayl yalnız 4_Elektronika_temiz_data.zip içindədir
+neticeler/4_Elektronika/temiz_data/Satislar.csv
 
 # Python və redaktor
 .venv/

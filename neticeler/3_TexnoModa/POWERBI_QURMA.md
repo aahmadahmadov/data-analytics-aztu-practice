@@ -51,7 +51,7 @@ Repo = bu layihənin bütün kod və izah faylları (Power Query `.m` faylları,
 `DataQovluq.m`, `Filial_xeritesi.m`, `Odenis_xeritesi.m`, `Brend_xeritesi.m`, `Mehsullar.m`, `Filiallar.m`, `Kampaniyalar.m`, `Qaytarmalar.m`, `Satislar_hazirliq.m`, `Satislar.m`.
 
 ### 0.3. Xam datanı ayrıca götür (GitHub-da YOXDUR)
-Xam data (CSV, JSON, Excel faylları) böyükdür, ona görə GitHub-a yüklənməyib. Onu layihə sahibindən ayrıca almalısan: `3_TexnoModa_Onlayn_Magaza.zip` faylı (USB, e-poçt, Google Drive və s.).
+Xam data repo-nun kökündədir: **`3_TexnoModa_Onlayn_Magaza.zip`** faylı (indicə açdığın `data-analytics-aztu-practice-main` qovluğunun içində). Ayrıca heç kimdən almağa ehtiyac yoxdur.
 
 ☐ `C:\` diskində `data` adlı qovluq yarat: **File Explorer → This PC → Local Disk (C:)** → boş yerə sağ klik → **New → Folder** → ad: `data`.
 ☐ `3_TexnoModa_Onlayn_Magaza.zip` faylına sağ klik → **Extract All…**.

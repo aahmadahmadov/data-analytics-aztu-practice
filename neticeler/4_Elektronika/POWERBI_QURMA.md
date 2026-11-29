@@ -53,7 +53,7 @@ Repo = bu layihənin bütün kod və izah faylları (Power Query `.m` faylları,
 `DataQovluq.m`, `Magaza_xeritesi.m`, `Odeme_tipi_xeritesi.m`, `Satislar_hazirliq.m`, `Magazalar.m`, `Mehsullar.m`, `Satislar.m`.
 
 ### 0.3. Xam datanı ayrıca götür (GitHub-da YOXDUR)
-Xam data (5 Excel faylı) böyükdür, ona görə GitHub-a yüklənməyib. Onu layihə sahibindən ayrıca almalısan: **`4. Elektornika şəbəkəsi.zip`** faylı (USB, e-poçt, Google Drive və s.). Zip ~100 MB-dır.
+Xam data repo-nun kökündədir: **`4. Elektornika şəbəkəsi.zip`** faylı (indicə açdığın `data-analytics-aztu-practice-main` qovluğunun içində). Ayrıca heç kimdən almağa ehtiyac yoxdur. Zip ~95 MB-dır, ona görə repo-nun endirilməsi bir az çəkə bilər.
 
 ☐ `C:\` diskində `data` adlı qovluq yarat: **File Explorer → This PC → Local Disk (C:)** → boş yerə sağ klik → **New → Folder** → ad: `data`.
 ☐ `4. Elektornika şəbəkəsi.zip` faylına sağ klik → **Extract All…**.
