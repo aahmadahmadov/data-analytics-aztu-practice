@@ -451,4 +451,10 @@ il_gun["Kampaniya mənfəət effekti %"] = (il_gun["Kampaniya günü"] - il_gun[
 print(il_gun.round(4).to_string())
 print("Kampaniya × İl üzrə: yuxarıdakı SUAL 3 cədvəlində 'Mənfəət effekti %' sütunu")
 
+# Drill-through yoxlaması: Novex AirBeat 3 (TM-0011) üçün xalis satış və mənfəət marjası
+print("\n=== Drill-through yoxlaması: TM-0011 ===")
+airbeat = s[s["Məhsul kodu"] == "TM-0011"]
+print(f"Xalis satış: {airbeat['Xalis satış'].sum():,.2f} AZN")
+print(f"Mənfəət marjası: {(airbeat['Xalis satış'].sum() - airbeat['Maya'].sum()) / airbeat['Xalis satış'].sum():.2%}")
+
 print("\nHazırdır.")
