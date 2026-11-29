@@ -22,11 +22,13 @@ Tapşırıqlar **Power BI** üçündür (Power Query → Model → DAX → Dashb
    - Hər texniki termin ilk dəfə işlənəndə bir cümlə ilə izah olunur (məs. "fakt cədvəli = hər satışın bir sətir olduğu əsas cədvəl").
 3. **Hər mərhələnin sonunda bir `.md` faylı.** Nə edildi, niyə, necə işləyir, təqdimatda nə deyilə bilər.
 4. **Rəqəm uydurma.** Hər rəqəm Python skriptinin real çıxışından gəlməlidir. Yoxlanmayan şey "yoxlanmayıb" deyə yazılır.
-5. **Power BI Windows-dadır, bu kompüter Linux-dur.** Ona görə:
+5. **Power BI Windows-dadır, bu kompüter Linux-dur və Windows qurulmayacaq.** Ona görə:
    - Python (pandas) = datanı araşdırmaq və **cavab açarı** (Power BI-da alınan rəqəmləri yoxlamaq üçün düzgün rəqəmlər).
-   - Power Query M kodu və DAX ölçüləri **mətn kimi** hazırlanır, istifadəçi Power BI Desktop-a köçürür. M/DAX burada işə salınmır — bunu `.md`-də açıq yaz.
+   - Power Query M kodu və DAX ölçüləri **mətn kimi** hazırlanır. M/DAX burada işə salınmır — bunu `.md`-də açıq yaz.
    - Python məntiqi M məntiqi ilə **eyni addımları** izləməlidir ki, rəqəmlər üst-üstə düşsün.
-6. Dil: bütün `.md`, şərhlər və Power Query addım adları **Azərbaycan dilində**.
+   - `.pbix`-i **Windows-u olan başqa biri** (və ya istifadəçi universitet laboratoriyasında) GitHub-dan repo-nu götürüb `POWERBI_QURMA.md` təlimatı ilə yığır. Bu təlimat Power BI-ı ilk dəfə açan adamın belə sual vermədən izləyə biləcəyi qədər dəqiq olmalıdır.
+6. **Git**: hər mərhələ bitəndə commit et və `origin main`-ə push et (`https://github.com/aahmadahmadov/data-analytics-aztu-practice`). Xam data və zip-lər git-ə düşmür.
+7. Dil: bütün `.md`, şərhlər və Power Query addım adları **Azərbaycan dilində**.
 
 ## Python
 
@@ -46,7 +48,7 @@ Ardıcıllıq (hər biri əvvəlkinin nəticəsini oxuyur):
 | 2 | `data-cleaner` | Təmizləmə: Python skripti + Power Query M kodu | `02_temizleme.md`, `power_query/*.m` |
 | 3 | `data-modeler` | Ulduz sxemi, Tarix cədvəli, DAX ölçüləri | `03_model_ve_dax.md` |
 | 4 | `insight-analyst` | Suallara rəqəmlə cavab, qrafiklər, dashboard planı | `04_dashboard_plani.md`, `05_neticeler.md` |
-| 5 | `report-writer` | Hamısını sadə dildə yığır, təqdimat planı | `IZAH.md`, `TEQDIMAT_PLANI.md` |
+| 5 | `report-writer` | Hamısını sadə dildə yığır, təqdimat planı, Windows-da yığma təlimatı | `IZAH.md`, `TEQDIMAT_PLANI.md`, `POWERBI_QURMA.md` |
 
 Hamısını bir dəfəyə işə salmaq: `/analyze-project <qısa ad>` (məs. `/analyze-project 1_FoodGo`).
 Tək mərhələ: `/analyze-project 1_FoodGo 2` (yalnız 2-ci mərhələ).
@@ -71,6 +73,7 @@ neticeler/<qısa ad>/
 ├── 05_neticeler.md
 ├── IZAH.md                 təqdimat üçün ümumi izah
 ├── TEQDIMAT_PLANI.md       slayd-slayd plan
+├── POWERBI_QURMA.md        Windows-da .pbix-i yığmaq üçün addım-addım təlimat
 ├── scripts/                01_kesfiyyat.py, 02_temizleme.py, 04_analiz.py
 ├── power_query/            hər sorğu üçün bir .m faylı
 ├── qrafikler/              .png qrafiklər

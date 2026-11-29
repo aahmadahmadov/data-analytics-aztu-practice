@@ -25,8 +25,9 @@ Qısa ad → qovluq uyğunluğu `CLAUDE.md`-dədir. Ad tanınmırsa, istifadəç
 2. Mərhələ nömrəsi verilibsə yalnız onu, verilməyibsə 1-dən 5-ə qədər **ardıcıl** işlət (hər biri əvvəlkinin faylını oxuyur, paralel olmaz).
 3. Hər mərhələdən əvvəl lazım olan faylın varlığını yoxla. Yoxdursa, istifadəçiyə hansı mərhələnin əvvəl işləməli olduğunu de.
 4. Agentə prompt: layihənin qısa adı, xam data qovluğunun tam yolu, nəticə qovluğu, və əvvəlki mərhələnin qısa xülasəsi.
-5. Hər mərhələdən sonra istifadəçiyə 2–4 sətir yaz: nə edildi, hansı `.md` faylını oxumalı, nəyəsə diqqət (məs. bağlanmayan sətirlər). Agent səhv/şübhəli nəticə qaytarsa, növbəti mərhələyə keçmədən istifadəçiyə de.
-6. Sonda: yaradılan faylların siyahısı və **istifadəçinin Power BI Desktop-da özü etməli olduğu işlər** (M kodunu yapışdırmaq, əlaqələr, ölçülər, dashboard, .pbix saxlamaq).
+5. Hər mərhələdən sonra commit et (`<ad>: mərhələ N — <qısa izah>`) və `git push origin main`.
+6. Hər mərhələdən sonra istifadəçiyə 2–4 sətir yaz: nə edildi, hansı `.md` faylını oxumalı, nəyəsə diqqət (məs. bağlanmayan sətirlər). Agent səhv/şübhəli nəticə qaytarsa, növbəti mərhələyə keçmədən istifadəçiyə de.
+7. Sonda: yaradılan faylların siyahısı və `POWERBI_QURMA.md`-yə keçid (Windows-da kim yığacaqsa, o faylı izləyir).
 
 ## Yoxlama (hər mərhələdən sonra özün bax)
 - `.md` faylı yazılıbmı, rəqəmlər skript çıxışı ilə üst-üstə düşürmü?

@@ -56,6 +56,13 @@ Tapşırıq tamamilə Power BI-a görə qurulub, Power BI Desktop isə yalnız W
 
 Python rəqəmləri **cavab açarıdır**. Power BI-da başqa rəqəm alsan, deməli bir addım səhvdir. Fərqi Claude-a yaz.
 
+### Windows-u kim edəcək?
+Bu kompüterə Windows qurulmayacaq (virtual maşın variantından imtina etdik). Bunun əvəzinə:
+1. Bütün iş burada hazırlanır və GitHub-a push olunur: https://github.com/aahmadahmadov/data-analytics-aztu-practice
+2. Windows-u olan biri (sən universitet laboratoriyasında və ya bir dostun) repo-nu endirir.
+3. Hər layihədəki `POWERBI_QURMA.md` təlimatını addım-addım izləyib `.pbix` faylını yığır.
+4. **Diqqət:** xam data GitHub-da yoxdur (çox böyükdür). Data zip-lərini ayrıca götür (flaş, Google Drive və s.).
+
 ## Agentlər (`.claude/agents/`)
 | Fayl | Rolu |
 |---|---|
