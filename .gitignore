@@ -1,0 +1,15 @@
+# Xam data böyükdür və .zip ehtiyat nüsxələri var — git-ə əlavə olunmur
+1_FoodGo_Yemek_Catdirilmasi/
+3_TexnoModa_Onlayn_Magaza/
+4. Elektornika şəbəkəsi/
+*.zip
+
+# Təmizlənmiş data skriptlə yenidən yaradıla bilir
+neticeler/*/temiz_data/
+
+# Python və redaktor
+.venv/
+__pycache__/
+.idea/
+.claude/settings.local.json
+~$*
