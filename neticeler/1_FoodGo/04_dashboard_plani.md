@@ -252,7 +252,7 @@ Səhifə 3-ün aşağısına mətn qutusu (**Insert → Text box**), 3 tövsiyə
 ## Power BI-da sən nə etməlisən
 ☐ Yuxarıdakı "addım-addım qurma" siyahısını sıra ilə et.
 ☐ Hər səhifəni bitirəndə ekran şəklini saxla (təqdimat üçün).
-☐ Bitəndə `.pbix`-i **File → Save as** ilə `neticeler/1_FoodGo/FoodGo_2025.pbix` adı ilə saxla.
+☐ Bitəndə `.pbix`-i **File → Save as** ilə `Soyad_Ad_FoodGo.pbix` adı ilə saxla (bax `POWERBI_QURMA.md`).
 
 ## Yoxlanmayanlar
 - **Dashboard Power BI-da qurulmayıb**, DAX burada işə salınmayıb. Yoxlama rəqəmləri Python-dan gəlir (`scripts/04_analiz.py`, `scripts/03_model.py`).
